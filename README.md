@@ -104,6 +104,7 @@
 
 ## 📊 GitHub Statistics
 
+
 <p align="center">
   <img
     src="./profile/stats.svg"
@@ -111,11 +112,12 @@
     alt="GitHub Statistics"
   />
   <img
-    src="./profile/languages.svg"
+    src="./profile/top-langs.svg"
     height="180"
     alt="Top Languages"
   />
 </p>
+
 
 ### 🔥 Contribution Streak
 
