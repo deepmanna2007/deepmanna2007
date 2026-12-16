@@ -102,21 +102,22 @@
 
 
 
-## 📊 GitHub Statistics
 
+## 📊 GitHub Statistics
 
 <p align="center">
   <img
-    src="./profile/stats.svg"
+    src="https://raw.githubusercontent.com/deepmanna2007/deepmanna2007/stats-output/stats.svg"
     height="180"
     alt="GitHub Statistics"
   />
   <img
-    src="./profile/top-langs.svg"
+    src="https://raw.githubusercontent.com/deepmanna2007/deepmanna2007/languages-output/languages.svg"
     height="180"
     alt="Top Languages"
   />
 </p>
+
 
 
 ### 🔥 Contribution Streak
