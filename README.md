@@ -100,16 +100,20 @@
 
 ---
 
+
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/deepmanna2007/deepmanna2007/stats-output/stats.svg" height="180" alt="GitHub statistics" />
-  <img src="https://raw.githubusercontent.com/deepmanna2007/deepmanna2007/languages-output/languages.svg" height="180" alt="Top languages" />
+  <img width="49%" src="./profile/stats.svg" alt="GitHub Statistics" />
+  <img width="49%" src="./profile/languages.svg" alt="Top Languages" />
 </p>
 
+### 🔥 Contribution Streak
+
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=deepmanna2007&theme=dracula&hide_border=false" alt="GitHub contribution streak" />
+  <img src="https://streak-stats.demolab.com?user=deepmanna2007&theme=dracula&hide_border=true" alt="GitHub Contribution Streak" />
 </p>
+
 
 ---
 
