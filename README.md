@@ -117,11 +117,17 @@
 
 ---
 
+
 ## 📈 Contribution Activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=deepmanna2007&theme=dracula&hide_border=true" alt="GitHub contribution activity graph" />
+  <img
+    width="98%"
+    src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=deepmanna2007&theme=dracula&hide_border=true"
+    alt="GitHub contribution activity graph"
+  />
 </p>
+
 
 ### 🐍 Contribution Snake Animation
 
