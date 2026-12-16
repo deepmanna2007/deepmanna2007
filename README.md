@@ -107,11 +107,6 @@
 
 <p align="center">
   <img
-    src="https://raw.githubusercontent.com/deepmanna2007/deepmanna2007/stats-output/stats.svg"
-    height="180"
-    alt="GitHub Statistics"
-  />
-  <img
     src="https://raw.githubusercontent.com/deepmanna2007/deepmanna2007/languages-output/languages.svg"
     height="180"
     alt="Top Languages"
