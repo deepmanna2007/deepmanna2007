@@ -14,10 +14,9 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Checkout Repository
-        uses: actions/checkout@v6
+      - uses: actions/checkout@v6
 
-      - name: Generate GitHub Stats
+      - name: Generate Stats Card
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: stats
@@ -25,12 +24,12 @@ jobs:
           path: profile/stats.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
-      - name: Generate Top Languages
+      - name: Generate Languages Card
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: top-langs
           options: username=deepmanna2007&layout=compact&theme=dracula&hide_border=true
-          path: profile/languages.svg
+          path: profile/top-langs.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Commit Generated Cards
