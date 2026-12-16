@@ -101,12 +101,31 @@
 ---
 
 
+
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img width="49%" src="./profile/stats.svg" alt="GitHub Statistics" />
-  <img width="49%" src="./profile/languages.svg" alt="Top Languages" />
+  <img
+    src="./profile/stats.svg"
+    height="180"
+    alt="GitHub Statistics"
+  />
+  <img
+    src="./profile/languages.svg"
+    height="180"
+    alt="Top Languages"
+  />
 </p>
+
+### 🔥 Contribution Streak
+
+<p align="center">
+  <img
+    src="https://streak-stats.demolab.com?user=deepmanna2007&theme=dracula&hide_border=true"
+    alt="GitHub Contribution Streak"
+  />
+</p>
+
 
 ### 🔥 Contribution Streak
 
