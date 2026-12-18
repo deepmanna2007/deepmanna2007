@@ -13,17 +13,16 @@
 
 ### Programming Languages
 <p>
-  <img src="https://skillicons.dev/icons?i=c,cpp,python,java" alt="Programming languages" />
+  <img src="https://skillicons.dev/icons?i=c,python,java" alt="Programming languages" />
 </p>
 
 ### Web Development
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,bootstrap,flask" alt="Web development" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,bootstrap,flask" alt="Web development" />
 </p>
 
 ### AI / Machine Learning
 <p>
-  <img src="https://skillicons.dev/icons?i=python" alt="Python" />
   <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
   <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
   <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-learn" />
@@ -32,58 +31,8 @@
 
 ### Cloud, Database & Development Tools
 <p>
-  <img src="https://skillicons.dev/icons?i=aws,gcp,docker,firebase,git,github,linux,mongodb,mysql,sqlite,postman" alt="Cloud, database and development tools" />
+  <img src="https://skillicons.dev/icons?i=aws,gcp,docker,firebase,git,github,linux,mysql,sqlite" alt="Cloud, database and development tools" />
 </p>
-
----
-
-## 🚀 Featured Projects
-
-<table>
-  <tr>
-    <td width="50%">
-      <h3 align="center">🏫 Campus-OS</h3>
-      <p align="center">An engineering college automation and scheduling system.</p>
-      <p align="center">
-        <a href="https://github.com/deepmanna2007/Campus-OS">
-          <img src="https://img.shields.io/badge/View%20Project-181717?style=for-the-badge&logo=github&logoColor=white" alt="Campus OS project" />
-        </a>
-      </p>
-    </td>
-    <td width="50%">
-      <h3 align="center">🎓 Campus Hub</h3>
-      <p align="center">A centralized platform for campus academic resources and communication.</p>
-      <p align="center">
-        <a href="https://github.com/deepmanna2007/Campus_Hub">
-          <img src="https://img.shields.io/badge/View%20Project-181717?style=for-the-badge&logo=github&logoColor=white" alt="Campus Hub project" />
-        </a>
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <h3 align="center">📚 Syllabiq</h3>
-      <p align="center">An academic-focused project designed to support student learning.</p>
-      <p align="center">
-        <a href="https://github.com/deepmanna2007/Syllabiq">
-          <img src="https://img.shields.io/badge/View%20Project-181717?style=for-the-badge&logo=github&logoColor=white" alt="Syllabiq project" />
-        </a>
-      </p>
-    </td>
-    <td width="50%">
-      <h3 align="center">🎙️ Ten Days of Voice Agents</h3>
-      <p align="center">Hands-on voice agent development using modern AI voice technologies.</p>
-      <p align="center">
-        <a href="https://github.com/deepmanna2007/ten-days-of-voice-agents-2025">
-          <img src="https://img.shields.io/badge/View%20Project-181717?style=for-the-badge&logo=github&logoColor=white" alt="Voice agents project" />
-        </a>
-      </p>
-    </td>
-  </tr>
-</table>
-
----
-
 
 
 
@@ -95,7 +44,7 @@
     src="https://raw.githubusercontent.com/deepmanna2007/deepmanna2007/main/profile/stats.svg"
     width="467"
     height="195"
-    alt="Deep Manna's GitHub Statistics"
+    alt="GitHub Statistics"
   />
 </p>
 
@@ -105,16 +54,12 @@
 
 ---
 
-
-## 📈 Contribution Activity
-
-
-<p align="center">
+<!-- <p align="center">
   <img
     src="./profile/github-streak.svg"
     alt="GitHub Contribution Streak"
   />
-</p>
+</p> -->
 
 
 
