@@ -6,67 +6,56 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=00F7FF&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+Profile!;Learning+AI+%26+Machine+Learning;Building+Projects+and+Learning+Every+Day;Turning+Ideas+into+Code!" alt="Typing SVG" />
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=deepmanna2007&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile views" />
-  <img src="https://img.shields.io/github/followers/deepmanna2007?label=Followers&style=social" alt="GitHub followers" />
-</p>
-
-
----
 
 ## 👨‍💻 About Me
 
-```yaml
-name: Deep Manna
-role: Computer Science Engineering Student
-location: India 🇮🇳
-currently_learning:
-  - Python & Data Structures
-  - Artificial Intelligence & Machine Learning
-  - Web Development
-interests:
-  - Building real-world solutions
-  - Cloud Technologies
-  - Software Development
-open_to:
-  - Collaborations
-  - Hackathons
-  - New Opportunities
-```
-
-### 🚀 What I'm Up To
-
-- 🔭 Exploring the world of **AI & Machine Learning**.
-- 🌱 Strengthening my skills in **Python, DSA & Web Development**.
-- 🛠️ Turning ideas into practical projects.
-- 🤝 Always excited to collaborate, participate in hackathons, and learn something new.
-
-### 💬 Let's Connect!
-
-📧 **Email:** [mannadeep2007@gmail.com](mailto:mannadeep2007@gmail.com)
-
----
 <p align="center">
-  <i>"Learning by building, growing by experimenting."</i> 🚀
+  I'm a Computer Science Engineering student passionate about exploring technology,
+  building meaningful projects, and continuously learning new things.
 </p>
 
----
-
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <h3>🧠 Currently Exploring</h3>
+      AI & Machine Learning<br/>
+      Python & Data Structures<br/>
+      Web Development
+    </td>
+    <td width="50%" align="center">
+      <h3>🚀 What Drives Me</h3>
+      Building Real-World Projects<br/>
+      Exploring Emerging Technologies<br/>
+      Learning Through Experimentation
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <h3>🤝 Open To</h3>
+      Hackathons & Competitions<br/>
+      Open-Source Contributions<br/>
+      Collaboration & Networking
+    </td>
+    <td width="50%" align="center">
+      <h3>📍 A Little About Me</h3>
+      Computer Science Student<br/>
+      Based in India 🇮🇳<br/>
+      Always Curious, Always Building
+    </td>
+  </tr>
+</table>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=FF6E96&center=true&vCenter=true&width=600&lines=Computer+Science+Engineering+Student;AI+%26+ML+Enthusiast;Python+%7C+DSA+%7C+Web+Development;Building+Ideas+Into+Reality" />
+  💬 Have an interesting idea or project?
+  <br/>
+  <a href="mailto:mannadeep2007@gmail.com">
+    <img src="https://img.shields.io/badge/Let's%20Connect-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Let's Connect"/>
+  </a>
 </p>
-
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=deepmanna2007&label=Profile%20Views&color=ff6e96&style=for-the-badge" />
+  <i>"Learn continuously. Build fearlessly. Grow together."</i> ✨
 </p>
-
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,c,java,html,css,js,git,github,firebase" />
-</p>
-
 
 
 
