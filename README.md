@@ -105,13 +105,16 @@
 
 ## 📊 GitHub Statistics
 
+
 <p align="center">
   <img
-    src="https://raw.githubusercontent.com/deepmanna2007/deepmanna2007/languages-output/languages.svg"
-    height="180"
-    alt="Top Languages"
+    src="https://raw.githubusercontent.com/deepmanna2007/deepmanna2007/main/profile/stats.svg"
+    width="467"
+    height="195"
+    alt="Deep Manna's GitHub Statistics"
   />
 </p>
+
 
 
 
