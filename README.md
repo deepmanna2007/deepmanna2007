@@ -8,48 +8,6 @@
 
 
 
-## 👨‍💻 About Me
-
-
-## 👨‍💻 About Me
-
-```yaml
-name: Deep Manna
-role: Computer Science Engineering Student
-location: India 🇮🇳
-
-currently_learning:
-  - Python & Data Structures
-  - Artificial Intelligence & Machine Learning
-  - Web Development
-
-interests:
-  - Building real-world projects
-  - Exploring emerging technologies
-  - Cloud Computing & Software Development
-
-currently_focused_on:
-  - Strengthening problem-solving skills
-  - Exploring AI/ML applications
-  - Turning ideas into practical solutions
-
-open_to:
-  - Hackathons & Competitions
-  - Open-Source Contributions
-  - Collaborations & Networking
-
-contact:
-  email: mannadeep2007@gmail.com
-```
-
-<p align="center">
-  <i>"Learn continuously. Build fearlessly. Grow together." 🚀</i>
-</p>
-```
-
-
-
-
 
 ## 🛠️ Tech Stack & Tools
 
