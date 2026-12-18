@@ -115,20 +115,6 @@
 
 
 
-### 🔥 Contribution Streak
-
-
-<div align="center">
-  <a href="https://git.io/streak-stats">
-    <img
-      src="https://streak-stats.demolab.com?user=deepmanna2007&theme=dracula&hide_border=true"
-      alt="GitHub Contribution Streak"
-    />
-  </a>
-</div>
-
-
-
 
 ---
 
@@ -136,11 +122,14 @@
 ## 📈 Contribution Activity
 
 
-<div align="center">
 
-<img src="https://streak-stats.demolab.com?user=deepmanna2007&theme=dracula&hide_border=true" alt="GitHub Contribution Streak" />
+<p align="center">
+  <img
+    src="https://streak-stats.demolab.com?user=deepmanna2007&amp;theme=dracula&amp;hide_border=true"
+    alt="GitHub Contribution Streak"
+  />
+</p>
 
-</div>
 
 
 ### 🐍 Contribution Snake Animation
