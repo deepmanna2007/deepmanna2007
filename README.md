@@ -11,19 +11,51 @@
   <img src="https://img.shields.io/github/followers/deepmanna2007?label=Followers&style=social" alt="GitHub followers" />
 </p>
 
+
 ---
 
 ## 👨‍💻 About Me
 
-- 🎓 Computer Science Engineering student from India.
-- 🤖 Interested in Artificial Intelligence and Machine Learning.
-- 💻 Currently learning Python, DSA, and Web Development.
-- 🚀 Building projects that solve real-world problems.
-- 🌱 Exploring AI/ML, cloud technologies, and software development.
-- 🤝 Open to collaborations, hackathons, and learning opportunities.
-- 📫 Reach me at: **mannadeep2007@gmail.com**
+
+# 👨‍💻 About Me
+
+```yaml
+name: Deep Manna
+role: Computer Science Engineering Student
+location: India 🇮🇳
+currently_learning:
+  - Python & Data Structures
+  - Artificial Intelligence & Machine Learning
+  - Web Development
+interests:
+  - Building real-world solutions
+  - Cloud Technologies
+  - Software Development
+open_to:
+  - Collaborations
+  - Hackathons
+  - New Opportunities
+```
+
+### 🚀 What I'm Up To
+
+- 🔭 Exploring the world of **AI & Machine Learning**.
+- 🌱 Strengthening my skills in **Python, DSA & Web Development**.
+- 🛠️ Turning ideas into practical projects.
+- 🤝 Always excited to collaborate, participate in hackathons, and learn something new.
+
+### 💬 Let's Connect!
+
+📧 **Email:** [mannadeep2007@gmail.com](mailto:mannadeep2007@gmail.com)
 
 ---
+<p align="center">
+  <i>"Learning by building, growing by experimenting."</i> 🚀
+</p>
+
+---
+
+
 
 ## 🛠️ Tech Stack & Tools
 
