@@ -10,53 +10,44 @@
 
 ## 👨‍💻 About Me
 
-<p align="center">
-  I'm a Computer Science Engineering student passionate about exploring technology,
-  building meaningful projects, and continuously learning new things.
-</p>
 
-<table>
-  <tr>
-    <td width="50%" align="center">
-      <h3>🧠 Currently Exploring</h3>
-      AI & Machine Learning<br/>
-      Python & Data Structures<br/>
-      Web Development
-    </td>
-    <td width="50%" align="center">
-      <h3>🚀 What Drives Me</h3>
-      Building Real-World Projects<br/>
-      Exploring Emerging Technologies<br/>
-      Learning Through Experimentation
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center">
-      <h3>🤝 Open To</h3>
-      Hackathons & Competitions<br/>
-      Open-Source Contributions<br/>
-      Collaboration & Networking
-    </td>
-    <td width="50%" align="center">
-      <h3>📍 A Little About Me</h3>
-      Computer Science Student<br/>
-      Based in India 🇮🇳<br/>
-      Always Curious, Always Building
-    </td>
-  </tr>
-</table>
+## 👨‍💻 About Me
+
+```yaml
+name: Deep Manna
+role: Computer Science Engineering Student
+location: India 🇮🇳
+
+currently_learning:
+  - Python & Data Structures
+  - Artificial Intelligence & Machine Learning
+  - Web Development
+
+interests:
+  - Building real-world projects
+  - Exploring emerging technologies
+  - Cloud Computing & Software Development
+
+currently_focused_on:
+  - Strengthening problem-solving skills
+  - Exploring AI/ML applications
+  - Turning ideas into practical solutions
+
+open_to:
+  - Hackathons & Competitions
+  - Open-Source Contributions
+  - Collaborations & Networking
+
+contact:
+  email: mannadeep2007@gmail.com
+```
 
 <p align="center">
-  💬 Have an interesting idea or project?
-  <br/>
-  <a href="mailto:mannadeep2007@gmail.com">
-    <img src="https://img.shields.io/badge/Let's%20Connect-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Let's Connect"/>
-  </a>
+  <i>"Learn continuously. Build fearlessly. Grow together." 🚀</i>
 </p>
+```
 
-<p align="center">
-  <i>"Learn continuously. Build fearlessly. Grow together."</i> ✨
-</p>
+
 
 
 
