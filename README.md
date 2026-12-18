@@ -16,9 +16,6 @@
 
 ## 👨‍💻 About Me
 
-
-# 👨‍💻 About Me
-
 ```yaml
 name: Deep Manna
 role: Computer Science Engineering Student
@@ -54,6 +51,22 @@ open_to:
 </p>
 
 ---
+
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=FF6E96&center=true&vCenter=true&width=600&lines=Computer+Science+Engineering+Student;AI+%26+ML+Enthusiast;Python+%7C+DSA+%7C+Web+Development;Building+Ideas+Into+Reality" />
+</p>
+
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=deepmanna2007&label=Profile%20Views&color=ff6e96&style=for-the-badge" />
+</p>
+
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,c,java,html,css,js,git,github,firebase" />
+</p>
+
 
 
 
